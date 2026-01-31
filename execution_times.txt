@@ -1,0 +1,6 @@
+Pipeline: 4326.33 seconds
+Cleaning: 0.91 seconds
+Quality: 0.02 seconds
+Topics: 188.67 seconds
+Emotion: 632.59 seconds
+Toxicity: 3504.15 seconds
